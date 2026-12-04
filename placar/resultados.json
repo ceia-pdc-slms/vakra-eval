@@ -1290,5 +1290,73 @@
    7,
    27
   ]
+ },
+ "time-b-eval-v5-gr3-think-think/cap1": {
+  "airline": [
+   11,
+   22
+  ],
+  "cookbook": [
+   12,
+   32
+  ],
+  "law_episode": [
+   25,
+   63
+  ],
+  "music_tracker": [
+   9,
+   18
+  ],
+  "shakespeare": [
+   18,
+   52
+  ],
+  "university": [
+   39,
+   66
+  ],
+  "world_development_indicators": [
+   8,
+   32
+  ]
+ },
+ "time-b-eval-v5-gr3-think-think/cap2": {
+  "airline": [
+   10,
+   18
+  ],
+  "cookbook": [
+   19,
+   37
+  ],
+  "law_episode": [
+   25,
+   47
+  ],
+  "mental_health_survey": [
+   12,
+   27
+  ],
+  "music_tracker": [
+   5,
+   19
+  ],
+  "shakespeare": [
+   24,
+   35
+  ],
+  "student_loan": [
+   39,
+   88
+  ],
+  "university": [
+   52,
+   61
+  ],
+  "world_development_indicators": [
+   4,
+   27
+  ]
  }
 }
