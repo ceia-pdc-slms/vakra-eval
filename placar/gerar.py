@@ -18,6 +18,7 @@ MODELOS = [("eval-v1", "https://github.com/ceia-pdc-slms/vakra-eval/issues/5", "
            ("eval-v4-ul-think", "https://github.com/ceia-pdc-slms/vakra-eval/issues/24", "time-b-eval-v4-ul-think", "b"),
            ("eval-v5", "https://github.com/ceia-pdc-slms/vakra-eval/issues/25", "time-a-eval-v5", "a"),
            ("eval-v5-gr3-think", "https://github.com/ceia-pdc-slms/vakra-eval/issues/29", "time-b-eval-v5-gr3-think", "b"),
+           ("eval-v6-gr3-nothink", "https://github.com/ceia-pdc-slms/vakra-eval/issues/30", "time-b-eval-v6-gr3-nothink", "b"),
            ("Qwen3.8-Flash-Next (FP8)", "", "qwen3.8-flash", "base"), ("Nemotron 3 Nano 4B", "", "nemotron-3-nano-4b", "base"),
            ("Lumi 4B", "https://huggingface.co/ceia-research/lumi-4b", "lumi-4b", "lumi"),
            ("T6-Lumi 4B", "https://huggingface.co/gustavobarrosss/t6-lumi-4b", "t6-lumi-4b", "base")]
